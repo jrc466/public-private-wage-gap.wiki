@@ -1,5 +1,5 @@
 #!/bin/bash
-ECCOLOC=./public-private-wagegap-SDS/
+ECCOLOC=./public-private-wage-gap-sds/
 SDSXSRV=sdsx.vrdc.cornell.edu
 SDSXLOC=/rdcprojects/br/jrc466-papers/public-private-wagegap/
 OPTS="--delete-excluded"
